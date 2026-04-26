@@ -1,0 +1,37 @@
+
+
+<body>
+
+<div class="container">
+    <h2>🏠 House Price Prediction</h2>
+
+    <form action="/predict" method="POST">
+
+        <input type="text" name="bedrooms" placeholder="Bedrooms" required>
+        <input type="text" name="bathrooms" placeholder="Bathrooms" required>
+        <input type="text" name="sqft_living" placeholder="Square Feet Living" required>
+        <input type="text" name="sqft_lot" placeholder="Square Feet Lot" required>
+        <input type="text" name="floors" placeholder="Floors" required>
+        <input type="text" name="waterfront" placeholder="Waterfront (0 or 1)" required>
+        <input type="text" name="view" placeholder="View (0-4)" required>
+        <input type="text" name="condition" placeholder="Condition (1-5)" required>
+        <input type="text" name="grade" placeholder="Grade (1-13)" required>
+        <input type="text" name="sqft_above" placeholder="Square Feet Above" required>
+        <input type="text" name="sqft_basement" placeholder="Square Feet Basement" required>
+        <input type="text" name="yr_built" placeholder="Year Built" required>
+        <input type="text" name="yr_renovated" placeholder="Year Renovated" required>
+        <input type="text" name="zipcode" placeholder="Zipcode" required>
+        <input type="text" name="lat" placeholder="Latitude" required>
+        <input type="text" name="long" placeholder="Longitude" required>
+        <input type="text" name="sqft_living15" placeholder="Square Feet Living 15" required>
+        <input type="text" name="sqft_lot15" placeholder="Square Feet Lot 15" required>
+        <button type="submit">Predict Price</button>
+    </form>
+
+    <div class="result">
+        {{ prediction_text }}
+    </div>
+</div>
+
+</body>
+</html>
